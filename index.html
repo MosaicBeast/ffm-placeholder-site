@@ -1,14 +1,21 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FlirtFlirtMove — Action-Based Speed Dating</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
 
   <style>
+    html {
+      font-size: 130%;
+    }
+
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       background: #7a0f1b; /* deep red */
       color: #f7f2e8; /* warm cream with a hint of yellow */
       display: flex;
@@ -31,8 +38,19 @@
     }
 
     .hearts {
-      font-size: 1.2rem;
       margin: 0 0.75rem;
+      line-height: 1;
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      vertical-align: -0.08em;
+    }
+
+    .hearts svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      fill: #ffffff; /* white heart */
     }
 
     p {
@@ -43,7 +61,7 @@
 
     .tagline {
       margin-top: 1.6rem;
-      font-size: 0.95rem;
+      font-size: 1.9rem;
       opacity: 0.85;
     }
   </style>
@@ -51,9 +69,17 @@
 <body>
   <div class="container">
     <h1>
-      <span class="hearts">❤️</span>
+      <span class="hearts" aria-hidden="true">
+        <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.4l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/>
+        </svg>
+      </span>
       FlirtFlirtMove
-      <span class="hearts">❤️</span>
+      <span class="hearts" aria-hidden="true">
+        <svg viewBox="0 0 24 24" role="img" focusable="false" aria-hidden="true">
+          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.4l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/>
+        </svg>
+      </span>
     </h1>
 
     <p>
